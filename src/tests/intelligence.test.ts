@@ -9,7 +9,14 @@ import {
   DEFAULT_INTELLIGENCE
 } from '../analysis/engine.js';
 import { categorizeRepo, matchKeyword, SYSTEM_REPOS } from '../core/categorize.js';
-import { getRepoBadges, deduplicateActivityLines } from '../render/renderReadme.js';
+import {
+  getRepoBadges,
+  deduplicateActivityLines,
+  slugifyHeading,
+  sanitizeMarkdownCell,
+  buildFallbackActivityFromRepos
+} from '../render/renderReadme.js';
+import { validate } from '../scripts/validate.js';
 
 describe('Intelligence Engine v2 (TypeScript)', () => {
   const intelCfg = DEFAULT_INTELLIGENCE;
@@ -267,5 +274,37 @@ describe('Intelligence Engine v2 (TypeScript)', () => {
     ].join('\n');
     const deduped = deduplicateActivityLines(raw);
     assert.equal(deduped.length, 2);
+  });
+
+  test('slugifyHeading matches GitHub anchor generation', () => {
+    assert.equal(slugifyHeading('AI & Prompt Engineering'), 'ai--prompt-engineering');
+    assert.equal(slugifyHeading('Music & Audio Technology'), 'music--audio-technology');
+    assert.equal(slugifyHeading('Creative Coding & 3D'), 'creative-coding--3d');
+    assert.equal(slugifyHeading('Archive & Learning'), 'archive--learning');
+  });
+
+  test('sanitizeMarkdownCell escapes pipes and newlines', () => {
+    assert.equal(sanitizeMarkdownCell('Hello | World\nLine 2'), 'Hello \\| World Line 2');
+    assert.equal(sanitizeMarkdownCell(null), '');
+    assert.equal(sanitizeMarkdownCell(undefined), '');
+  });
+
+  test('buildFallbackActivityFromRepos excludes system repos and formats UTC dates', () => {
+    const repos: any[] = [
+      { name: 'index', updated_at: '2026-10-26', archived: false },
+      { name: 'portfolio', updated_at: '2026-10-25', archived: false },
+      { name: 'old-archived', updated_at: '2026-10-24', archived: true },
+      { name: 'acid-synth', updated_at: '2026-10-20', archived: false }
+    ];
+    const lines = buildFallbackActivityFromRepos(repos).split('\n').filter(Boolean);
+    assert.equal(lines.length, 2);
+    assert.ok(lines[0].includes('**Oct 25**'));
+    assert.ok(lines[0].includes('ALEVOLDON/portfolio'));
+    assert.ok(lines[1].includes('**Oct 20**'));
+    assert.ok(lines[1].includes('ALEVOLDON/acid-synth'));
+  });
+
+  test('validate passes on workspace data', () => {
+    assert.doesNotThrow(() => validate());
   });
 });

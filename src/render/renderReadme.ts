@@ -27,6 +27,14 @@ export function sanitizeMarkdownCell(text: string | null | undefined): string {
   return String(text).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim();
 }
 
+export function slugifyHeading(title: string): string {
+  return title
+    .trim()
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s-]/gu, '')
+    .replace(/\s/g, '-');
+}
+
 export function getBadgeForTopic(topic: string, techBadgesMap: TechBadgesMap): string {
   const key = topic.toLowerCase();
   if (techBadgesMap[key]) {
@@ -175,7 +183,7 @@ export async function renderReadme(): Promise<void> {
     const s = insights.ecosystem_stats;
     statsMarkdown = `![Repos](https://img.shields.io/badge/REPOSITORIES-${s.total_repos}-blueviolet?style=flat-square&logo=github&logoColor=white) ![Stars](https://img.shields.io/badge/STARS-${s.total_stars}-gold?style=flat-square&logo=apachespark&logoColor=white)`;
   }
-  template = template.replace('{{ ECOSYSTEM_STATS }}', statsMarkdown);
+  template = template.replace('{{ ECOSYSTEM_STATS }}', () => statsMarkdown);
 
   // Create lookup map
   const reposMap: Record<string, RepoData> = {};
@@ -210,7 +218,7 @@ export async function renderReadme(): Promise<void> {
       }
     }
   }
-  template = template.replace('{{ FEATURED_PROJECTS }}', featuredMarkdown.trim());
+  template = template.replace('{{ FEATURED_PROJECTS }}', () => featuredMarkdown.trim());
 
   // 2. Navigation
   console.log('Rendering Category Links...');
@@ -224,11 +232,11 @@ export async function renderReadme(): Promise<void> {
   };
   let navMarkdown = '';
   for (const category of config.categories) {
-    const anchor = category.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    const anchor = slugifyHeading(category.title);
     const badge = categoryBadges[category.id] ? `${categoryBadges[category.id]} ` : '';
     navMarkdown += `- ${badge}[**${category.title}**](#${anchor}) — ${category.description.split('.')[0]}.\n`;
   }
-  template = template.replace('{{ CATEGORY_LINKS }}', navMarkdown.trim());
+  template = template.replace('{{ CATEGORY_LINKS }}', () => navMarkdown.trim());
 
   // 3. Category Sections
   console.log('Rendering Categories...');
@@ -276,7 +284,7 @@ export async function renderReadme(): Promise<void> {
       // Status determination
       if (rData.archived || category.id === 'archive' || (rConf.notes && rConf.notes.toLowerCase().includes('archive'))) {
         statusText = '![Archived](https://img.shields.io/badge/Status-Archived-lightgrey?style=flat-square&logo=archivebox&logoColor=white)';
-      } else if (daysSince(rData.updated_at) > 365) {
+      } else if (!rConf.featured && daysSince(rData.updated_at) > 365) {
         statusText = '![Maintenance](https://img.shields.io/badge/Status-Maintenance-orange?style=flat-square&logo=dependabot&logoColor=white)';
       }
 
@@ -326,7 +334,7 @@ export async function renderReadme(): Promise<void> {
   if (sectionsMarkdown.endsWith('---')) {
     sectionsMarkdown = sectionsMarkdown.substring(0, sectionsMarkdown.lastIndexOf('---')).trim();
   }
-  template = template.replace('{{ CATEGORY_SECTIONS }}', sectionsMarkdown);
+  template = template.replace('{{ CATEGORY_SECTIONS }}', () => sectionsMarkdown);
 
   // 4. Insights
   console.log('Rendering Insights...');
@@ -356,7 +364,7 @@ export async function renderReadme(): Promise<void> {
   } else {
     insightsMarkdown = '_No recent intelligence analysis available._\n';
   }
-  template = template.replace('{{ INSIGHTS }}', insightsMarkdown);
+  template = template.replace('{{ INSIGHTS }}', () => insightsMarkdown);
 
   // 5. Tech Cloud
   console.log('Rendering Tech Cloud...');
@@ -367,16 +375,19 @@ export async function renderReadme(): Promise<void> {
       topicsCount[t] = (topicsCount[t] || 0) + 1;
     }
   }
-  const topTopics = Object.entries(topicsCount)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 20);
+  const sortedTopics = Object.entries(topicsCount).sort((a, b) => b[1] - a[1]);
 
-  let techCloudMarkdown = '';
-  for (const [topic] of topTopics) {
-    const badgeStr = getBadgeForTopic(topic, techBadgesMap);
-    techCloudMarkdown += `${badgeStr} `;
+  const techCloudBadges: string[] = [];
+  const seenCloudLabels = new Set<string>();
+  for (const [topic] of sortedTopics) {
+    if (techCloudBadges.length >= 20) break;
+    const key = topic.toLowerCase();
+    const labelKey = techBadgesMap[key] ? techBadgesMap[key].label.toLowerCase() : key;
+    if (seenCloudLabels.has(labelKey)) continue;
+    seenCloudLabels.add(labelKey);
+    techCloudBadges.push(getBadgeForTopic(topic, techBadgesMap));
   }
-  template = template.replace('{{ TECH_CLOUD }}', techCloudMarkdown.trim());
+  template = template.replace('{{ TECH_CLOUD }}', () => techCloudBadges.join(' '));
 
   // 6. Recent Activity
   console.log('Fetching Recent Activity...');
@@ -392,7 +403,7 @@ export async function renderReadme(): Promise<void> {
       const shortRepoName = ev.repo.name.includes('/') ? ev.repo.name.split('/')[1] : ev.repo.name;
       if (SYSTEM_REPOS.has(shortRepoName)) continue;
 
-      const dateStr = new Date(ev.created_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      const dateStr = new Date(ev.created_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
       const dedupKey = `${dateStr}:${ev.type}:${ev.repo.name}`;
       if (seenEventKeys.has(dedupKey)) continue;
 
@@ -433,7 +444,7 @@ export async function renderReadme(): Promise<void> {
       activityMarkdown = '_No recent prominent activity in the last 90 days._\n';
     }
   }
-  template = template.replace('{{ RECENT_ACTIVITY }}', activityMarkdown.trim());
+  template = template.replace('{{ RECENT_ACTIVITY }}', () => activityMarkdown.trim());
 
   // Write to README
   console.log('Writing README.md...');
