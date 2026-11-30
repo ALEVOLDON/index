@@ -8,6 +8,10 @@ on:
       - main
   workflow_dispatch: # Allows manual trigger from GitHub UI
 
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
