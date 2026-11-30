@@ -1,7 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchJSON } from './githubApi.js';
+import { fetchJSON, fetchAllPages } from './githubApi.js';
 import { ProjectsConfig } from '../types/config.js';
 import { RepoData, GitHubApiRepo } from '../types/repo.js';
 
@@ -26,15 +26,7 @@ export async function fetchRepositories(): Promise<RepoData[]> {
   }
 
   console.log('Fetching all public repositories...');
-  const allRepos: GitHubApiRepo[] = [];
-  let page = 1;
-  while (true) {
-    const reposPage = await fetchJSON<GitHubApiRepo[]>(`users/${USERNAME}/repos?per_page=100&page=${page}&type=public`);
-    if (!Array.isArray(reposPage) || reposPage.length === 0) break;
-    allRepos.push(...reposPage);
-    if (reposPage.length < 100) break;
-    page++;
-  }
+  const allRepos = await fetchAllPages<GitHubApiRepo>(`users/${USERNAME}/repos?type=public`);
   console.log(`Fetched ${allRepos.length} public repositories from GitHub.`);
 
   // Fetch topics if missing from repo object

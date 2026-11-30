@@ -14,9 +14,14 @@ export function getHeaders(): Record<string, string> {
 
 export async function fetchJSON<T = any>(endpoint: string, options: RequestInit = {}): Promise<T> {
   const url = endpoint.startsWith('http') ? endpoint : `${GITHUB_API_URL}${endpoint}`;
+  const defaultSignal = AbortSignal.timeout(15000);
+  const contentTypeHeader: Record<string, string> = options.body
+    ? { 'Content-Type': 'application/json' }
+    : {};
   let res = await fetch(url, {
     ...options,
-    headers: { ...getHeaders(), ...(options.headers as Record<string, string>) }
+    signal: options.signal ?? defaultSignal,
+    headers: { ...getHeaders(), ...contentTypeHeader, ...(options.headers as Record<string, string>) }
   });
 
   if (res.status === 401 && process.env.GITHUB_TOKEN) {
@@ -24,10 +29,12 @@ export async function fetchJSON<T = any>(endpoint: string, options: RequestInit 
     const fallbackHeaders: Record<string, string> = {
       'User-Agent': 'Node.js README Updater',
       'Accept': 'application/vnd.github+json',
-      'X-GitHub-Api-Version': '2022-11-28'
+      'X-GitHub-Api-Version': '2022-11-28',
+      ...contentTypeHeader
     };
     res = await fetch(url, {
       ...options,
+      signal: options.signal ?? AbortSignal.timeout(15000),
       headers: { ...fallbackHeaders, ...(options.headers as Record<string, string>) }
     });
   }

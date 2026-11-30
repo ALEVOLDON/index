@@ -125,8 +125,7 @@ export async function runAutoDiscovery(): Promise<void> {
       (metrics.momentum_score !== undefined && metrics.momentum_score >= momentumThreshold) ||
       (metrics.days_inactive !== undefined && metrics.days_inactive <= 180 && repo.description)
     ) {
-      const { primary } = categorizeRepo(repo, intelCfg);
-      categoryId = metrics.primary_category || primary;
+      categoryId = metrics.primary_category || categorizeRepo(repo, intelCfg).primary;
       shouldAdd = true;
       note = repo.topics && repo.topics.length > 0 ? 'Auto-discovered' : 'Auto-discovered (description-based)';
     }

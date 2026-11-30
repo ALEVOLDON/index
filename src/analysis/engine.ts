@@ -354,7 +354,7 @@ export function buildInsights(): InsightsData {
     });
 
     // Rising Projects criteria
-    const risingMinMom = thresholds.rising_momentum_min ?? 0.55;
+    const risingMinMom = thresholds.rising_momentum_min ?? 0.50;
     const risingMinAct = thresholds.rising_activity_min ?? 0.40;
     if (
       momScore >= risingMinMom &&
