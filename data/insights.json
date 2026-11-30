@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-11-30T07:30:36.182Z",
+  "generated_at": "2026-11-30T13:09:50.672Z",
   "ecosystem_stats": {
     "total_repos": 109,
     "total_stars": 18,
@@ -567,7 +567,7 @@
       "activity_score": 1,
       "momentum_score": 0.87,
       "recommendation_score": 0,
-      "days_inactive": 1
+      "days_inactive": 0
     },
     {
       "repo": "iphone-3d-website-starter",
@@ -885,10 +885,10 @@
       ],
       "suggested_category": "ai",
       "health_score": 0.8,
-      "activity_score": 0.7,
-      "momentum_score": 0.5,
-      "recommendation_score": 0.58,
-      "days_inactive": 34
+      "activity_score": 1,
+      "momentum_score": 0.85,
+      "recommendation_score": 0.74,
+      "days_inactive": 0
     },
     {
       "repo": "point-cloud-surface",
@@ -912,7 +912,7 @@
       "activity_score": 1,
       "momentum_score": 0.88,
       "recommendation_score": 0.83,
-      "days_inactive": 1
+      "days_inactive": 0
     },
     {
       "repo": "Prototypes",
@@ -1319,7 +1319,14 @@
       "momentum_score": 0.88,
       "activity_score": 1,
       "primary_category": "frontend",
-      "reason": "Revived project with recent active pushes (1 days ago, momentum 0.88)"
+      "reason": "Revived project with recent active pushes (0 days ago, momentum 0.88)"
+    },
+    {
+      "repo": "obsidian_posts_smart_tags",
+      "momentum_score": 0.85,
+      "activity_score": 1,
+      "primary_category": "ai",
+      "reason": "Revived project with recent active pushes (0 days ago, momentum 0.85)"
     },
     {
       "repo": "SmartFridge-Telemetry-Kiosk",
@@ -1334,13 +1341,6 @@
       "activity_score": 1,
       "primary_category": "productivity",
       "reason": "High momentum (0.7) with updates in the last 7 days"
-    },
-    {
-      "repo": "full_roadmap_ai_enthusiast_2026",
-      "momentum_score": 0.58,
-      "activity_score": 0.7,
-      "primary_category": "ai",
-      "reason": "Strong momentum (0.58) with recent updates (88 days ago)"
     }
   ],
   "featured_recommendations": [
@@ -1362,7 +1362,7 @@
       "primary_category": "frontend",
       "reasons": [
         "High completeness & health (0.95)",
-        "Active updates (1 days ago)",
+        "Active updates (0 days ago)",
         "Strong momentum (0.88)",
         "Live demo homepage available",
         "2 star(s)"
