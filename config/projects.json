@@ -326,7 +326,7 @@
     {
       "id": "archive",
       "title": "Archive & Learning",
-      "description": "Old projects, forks, and learning materials (over 60 repositories in total).",
+      "description": "Old projects, forks, and learning materials.",
       "repos": [
         {
           "name": "CS50-s-Web-Programming-with-Python-and-JavaScript",

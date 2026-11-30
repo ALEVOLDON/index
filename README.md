@@ -76,12 +76,12 @@ Welcome to my master catalog! Here, all my projects are gathered and structured,
 ---
 
 ## Navigation by Categories
-- ![AI](https://img.shields.io/badge/AI-6366F1?style=flat-square&logo=openai&logoColor=white) [**AI & Prompt Engineering**](#ai-prompt-engineering) — Projects at the intersection of artificial intelligence and development.
-- ![Music](https://img.shields.io/badge/Music-FF5500?style=flat-square&logo=audacity&logoColor=white) [**Music & Audio Technology**](#music-audio-technology) — My passion: tools for musicians and sound designers.
-- ![Frontend](https://img.shields.io/badge/Frontend-3178C6?style=flat-square&logo=react&logoColor=white) [**Frontend & Web Development**](#frontend-web-development) — Modern interfaces and interactive web applications.
-- ![Creative](https://img.shields.io/badge/Creative-F5792A?style=flat-square&logo=blender&logoColor=white) [**Creative Coding & 3D**](#creative-coding-3d) — Experiments with visualization and procedural generation.
-- ![Productivity](https://img.shields.io/badge/Productivity-339933?style=flat-square&logo=nodedotjs&logoColor=white) [**Productivity & Tools**](#productivity-tools) — Utilities for automation and productivity.
-- ![Archive](https://img.shields.io/badge/Archive-6E7681?style=flat-square&logo=archivebox&logoColor=white) [**Archive & Learning**](#archive-learning) — Old projects, forks, and learning materials (over 60 repositories in total).
+- ![AI](https://img.shields.io/badge/AI-6366F1?style=flat-square&logo=openai&logoColor=white) [**AI & Prompt Engineering**](#ai--prompt-engineering) — Projects at the intersection of artificial intelligence and development.
+- ![Music](https://img.shields.io/badge/Music-FF5500?style=flat-square&logo=audacity&logoColor=white) [**Music & Audio Technology**](#music--audio-technology) — My passion: tools for musicians and sound designers.
+- ![Frontend](https://img.shields.io/badge/Frontend-3178C6?style=flat-square&logo=react&logoColor=white) [**Frontend & Web Development**](#frontend--web-development) — Modern interfaces and interactive web applications.
+- ![Creative](https://img.shields.io/badge/Creative-F5792A?style=flat-square&logo=blender&logoColor=white) [**Creative Coding & 3D**](#creative-coding--3d) — Experiments with visualization and procedural generation.
+- ![Productivity](https://img.shields.io/badge/Productivity-339933?style=flat-square&logo=nodedotjs&logoColor=white) [**Productivity & Tools**](#productivity--tools) — Utilities for automation and productivity.
+- ![Archive](https://img.shields.io/badge/Archive-6E7681?style=flat-square&logo=archivebox&logoColor=white) [**Archive & Learning**](#archive--learning) — Old projects, forks, and learning materials.
 
 ---
 
@@ -103,7 +103,7 @@ Welcome to my master catalog! Here, all my projects are gathered and structured,
 
 | Project | Description | Technologies | Status | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| [acid-synth](https://github.com/ALEVOLDON/acid-synth)<br><small>Updated: 2025-11-02</small> | Interactive acid synthesizer with oscilloscope. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-41B883?style=flat-square&logo=qt&logoColor=white) | ![Maintenance](https://img.shields.io/badge/Status-Maintenance-orange?style=flat-square&logo=dependabot&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ALEVOLDON/acid-synth) |
+| [acid-synth](https://github.com/ALEVOLDON/acid-synth)<br><small>Updated: 2025-11-02</small> | Interactive acid synthesizer with oscilloscope. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-41B883?style=flat-square&logo=qt&logoColor=white) | ![Featured](https://img.shields.io/badge/Status-Featured-f1e05a?style=flat-square&logo=githubsponsors&logoColor=black) | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ALEVOLDON/acid-synth) |
 | [Modular-Genesis](https://github.com/ALEVOLDON/Modular-Genesis)<br><small>![Stars](https://img.shields.io/badge/stars-4-gold?style=flat-square) • Updated: 2026-09-14</small> | Portal about modular synthesis and generative music. | ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) | ![Featured](https://img.shields.io/badge/Status-Featured-f1e05a?style=flat-square&logo=githubsponsors&logoColor=black) | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ALEVOLDON/Modular-Genesis) |
 | [SPA-Eurorack-Market-Guide](https://github.com/ALEVOLDON/SPA-Eurorack-Market-Guide)<br><small>![Stars](https://img.shields.io/badge/stars-1-gold?style=flat-square) • Updated: 2026-09-12</small> | Interactive Eurorack second-hand market guide and safety console for European musicians. | ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) ![Eurorack](https://img.shields.io/badge/Eurorack-FF5500?style=flat-square&logo=abletonlive&logoColor=white) ![Modular Synth](https://img.shields.io/badge/Modular%20Synth-FF5500?style=flat-square&logo=abletonlive&logoColor=white) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square&logo=githubactions&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ALEVOLDON/SPA-Eurorack-Market-Guide) |
 | [web-hero-modular](https://github.com/ALEVOLDON/web-hero-modular)<br><small>Updated: 2026-08-28</small> | Live Modular Genesis lab: Blender rack, Three.js, GSAP, Web Audio. | ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![Eurorack](https://img.shields.io/badge/Eurorack-FF5500?style=flat-square&logo=abletonlive&logoColor=white) ![Generative Music](https://img.shields.io/badge/Generative%20Music-FF5500?style=flat-square&logo=audacity&logoColor=white) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square&logo=githubactions&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ALEVOLDON/web-hero-modular) |
@@ -162,7 +162,7 @@ Welcome to my master catalog! Here, all my projects are gathered and structured,
 ---
 
 ## Archive & Learning
-*Old projects, forks, and learning materials (over 60 repositories in total).*
+*Old projects, forks, and learning materials.*
 
 <details>
 <summary><b>View Archived & Learning Repositories (17 items)</b></summary>
@@ -220,11 +220,11 @@ Welcome to my master catalog! Here, all my projects are gathered and structured,
 
 ## Recent Activity
 <!-- RECENT_ACTIVITY_START -->
+- **Nov 29** — ![Push](https://img.shields.io/badge/-push-blue?style=flat-square&logo=git&logoColor=white) Pushed changes to **[ALEVOLDON/Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)** (main)
+- **Nov 29** — ![Push](https://img.shields.io/badge/-push-blue?style=flat-square&logo=git&logoColor=white) Pushed changes to **[ALEVOLDON/portfolio](https://github.com/ALEVOLDON/portfolio)** (main)
 - **Nov 29** — ![Push](https://img.shields.io/badge/-push-blue?style=flat-square&logo=git&logoColor=white) Pushed changes to **[ALEVOLDON/UPS-ExeGate-SpecialPro-UNB-1200](https://github.com/ALEVOLDON/UPS-ExeGate-SpecialPro-UNB-1200)** (main)
 - **Nov 28** — ![Push](https://img.shields.io/badge/-push-blue?style=flat-square&logo=git&logoColor=white) Pushed changes to **[ALEVOLDON/portfolio](https://github.com/ALEVOLDON/portfolio)** (main)
 - **Nov 29** — ![Release](https://img.shields.io/badge/-release-blueviolet?style=flat-square&logo=github&logoColor=white) Released **v1.9.0** in **[ALEVOLDON/portfolio](https://github.com/ALEVOLDON/portfolio)**
-- **Nov 29** — ![Release](https://img.shields.io/badge/-release-blueviolet?style=flat-square&logo=github&logoColor=white) Released **v0.8.0** in **[ALEVOLDON/Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)**
-- **Nov 26** — ![Push](https://img.shields.io/badge/-push-blue?style=flat-square&logo=git&logoColor=white) Pushed changes to **[ALEVOLDON/portfolio](https://github.com/ALEVOLDON/portfolio)** (main)
 <!-- RECENT_ACTIVITY_END -->
 
 ---
