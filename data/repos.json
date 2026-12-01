@@ -293,7 +293,7 @@
   {
     "name": "bot-manager-dashboard",
     "stars": 0,
-    "updated_at": "2026-10-05",
+    "updated_at": "2026-12-01",
     "topics": [
       "bot-manager",
       "control-panel",
@@ -318,7 +318,7 @@
     "open_issues_count": 0,
     "created_at": "2026-07-31",
     "homepage": "",
-    "size": 2078,
+    "size": 2291,
     "archived": false
   },
   {
@@ -967,7 +967,7 @@
     "open_issues_count": 1,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 852,
+    "size": 865,
     "archived": false
   },
   {
@@ -1506,7 +1506,7 @@
     "open_issues_count": 0,
     "created_at": "2026-04-14",
     "homepage": "",
-    "size": 1010,
+    "size": 1015,
     "archived": false
   },
   {
@@ -1540,7 +1540,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-01",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1563,7 +1563,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 195176,
+    "size": 195226,
     "archived": false
   },
   {
