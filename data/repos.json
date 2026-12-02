@@ -132,7 +132,7 @@
   {
     "name": "ALEVOLDON",
     "stars": 0,
-    "updated_at": "2026-08-28",
+    "updated_at": "2026-12-02",
     "topics": [],
     "tracked": false,
     "category": null,
@@ -144,7 +144,7 @@
     "open_issues_count": 0,
     "created_at": "2021-12-12",
     "homepage": "",
-    "size": 4612,
+    "size": 4618,
     "archived": false
   },
   {
@@ -938,7 +938,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-01",
     "topics": [
       "ai",
       "audio-development",
@@ -967,7 +967,7 @@
     "open_issues_count": 1,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 865,
+    "size": 884,
     "archived": false
   },
   {
@@ -1045,7 +1045,7 @@
   {
     "name": "jmf-radio",
     "stars": 1,
-    "updated_at": "2026-09-14",
+    "updated_at": "2026-12-02",
     "topics": [
       "blender3d",
       "cyberpunk",
@@ -1070,7 +1070,7 @@
     "open_issues_count": 0,
     "created_at": "2026-08-16",
     "homepage": "",
-    "size": 31474,
+    "size": 38096,
     "archived": false
   },
   {
@@ -1382,7 +1382,7 @@
   {
     "name": "Modular-Genesis",
     "stars": 4,
-    "updated_at": "2026-09-14",
+    "updated_at": "2026-12-02",
     "topics": [
       "ableton-live",
       "astro",
@@ -1512,7 +1512,7 @@
   {
     "name": "point-cloud-surface",
     "stars": 0,
-    "updated_at": "2026-03-10",
+    "updated_at": "2026-12-02",
     "topics": [
       "3d",
       "blender",
@@ -1534,13 +1534,13 @@
     "open_issues_count": 0,
     "created_at": "2026-03-10",
     "homepage": "https://alevoldon.github.io/point-cloud-surface/",
-    "size": 20223,
+    "size": 20224,
     "archived": false
   },
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-02",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1563,7 +1563,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 195226,
+    "size": 195231,
     "archived": false
   },
   {
@@ -1844,7 +1844,7 @@
   {
     "name": "SmartFridge-Telemetry-Kiosk",
     "stars": 0,
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-02",
     "topics": [
       "energy-monitoring",
       "flask",
@@ -1870,7 +1870,7 @@
     "open_issues_count": 0,
     "created_at": "2026-09-01",
     "homepage": "https://alevoldon.github.io/SmartFridge-Telemetry-Kiosk/",
-    "size": 3406,
+    "size": 3633,
     "archived": false
   },
   {
@@ -2141,7 +2141,7 @@
   {
     "name": "web-hero-modular",
     "stars": 0,
-    "updated_at": "2026-08-28",
+    "updated_at": "2026-12-02",
     "topics": [
       "3d-graphics",
       "audio-visualizer",
@@ -2162,13 +2162,13 @@
     "category": "music",
     "fork": false,
     "description": "🎛️ Real-time 3D Eurorack Synthesizer hero experience & interactive audio lab built with Three.js, GSAP, Web Audio API, and Blender Draco 3D assets.",
-    "language": "Python",
+    "language": "JavaScript",
     "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-08-14",
     "homepage": "https://alevoldon.github.io/web-hero-modular/",
-    "size": 40556,
+    "size": 54466,
     "archived": false
   },
   {
