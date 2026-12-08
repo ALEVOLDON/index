@@ -123,6 +123,14 @@
           "notes": "Auto-discovered (no topics)",
           "custom_description": "A convenient GUI application for downloading your liked tracks from SoundCloud.",
           "custom_badges": ""
+        },
+        {
+          "name": "reason-dub-controller",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered (description-based)",
+          "custom_description": "Live 8-channel Dub Techno MIDI controller, web console, and sound bank for Reason 14 Free",
+          "custom_badges": ""
         }
       ]
     },
