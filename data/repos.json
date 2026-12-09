@@ -938,7 +938,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "topics": [
       "ai",
       "audio-development",
@@ -967,7 +967,7 @@
     "open_issues_count": 2,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 937,
+    "size": 948,
     "archived": false
   },
   {
@@ -1540,7 +1540,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1563,7 +1563,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 195259,
+    "size": 195268,
     "archived": false
   },
   {
@@ -1641,19 +1641,31 @@
   {
     "name": "reason-dub-controller",
     "stars": 0,
-    "updated_at": "2026-12-07",
-    "topics": [],
+    "updated_at": "2026-12-08",
+    "topics": [
+      "daw",
+      "detroit-techno",
+      "dub-techno",
+      "electronic-music",
+      "loopmidi",
+      "mcp",
+      "midi-controller",
+      "midi-sequencer",
+      "music-production",
+      "python",
+      "reason-studios"
+    ],
     "tracked": true,
     "category": "music",
     "fork": false,
-    "description": "Live 8-channel Dub Techno MIDI controller, web console, and sound bank for Reason 14 Free",
+    "description": "Live 8-channel Dub Techno MIDI sequencer, web console, custom sound bank & MCP workflow for Reason 14 Free",
     "language": "Python",
     "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-12-07",
-    "homepage": "",
-    "size": 2810,
+    "homepage": "https://alevoldon.github.io/reason-dub-controller/",
+    "size": 25973,
     "archived": false
   },
   {
