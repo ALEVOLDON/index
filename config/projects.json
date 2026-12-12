@@ -281,6 +281,14 @@
           "notes": "",
           "custom_description": "First steps in 3D web.",
           "custom_badges": "![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)"
+        },
+        {
+          "name": "av-portfolio",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered",
+          "custom_description": "AV // LAB — Interactive Audio-Visual Portfolio for Cycling '74 Max 9 / Jitter / RNBO (Three.js GLSL + Web Audio / AudioWorklet)",
+          "custom_badges": ""
         }
       ]
     },
