@@ -202,20 +202,20 @@ Welcome to my master catalog! Here, all my projects are gathered and structured,
 - ![Insight](https://img.shields.io/badge/-insight-6366F1?style=flat-square&logo=probot&logoColor=white) You have 10 tracked active repositories inactive for over 1 year.
 
 **Rising & Active Momentum Projects:**
-- ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)** (ai) — _Revived project with recent active pushes (4 days ago, momentum 0.9)_
-- ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[portfolio](https://github.com/ALEVOLDON/portfolio)** (frontend) — _Revived project with recent active pushes (0 days ago, momentum 0.88)_
+- ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)** (ai) — _Revived project with recent active pushes (5 days ago, momentum 0.9)_
+- ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[portfolio](https://github.com/ALEVOLDON/portfolio)** (frontend) — _Revived project with recent active pushes (1 days ago, momentum 0.88)_
 - ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[av-portfolio](https://github.com/ALEVOLDON/av-portfolio)** (creative) — _High momentum (0.84) with updates in the last 7 days_
 - ![Rising](https://img.shields.io/badge/-rising-FF4500?style=flat-square&logo=speedtest&logoColor=white) **[reason-dub-controller](https://github.com/ALEVOLDON/reason-dub-controller)** (music) — _High momentum (0.84) with updates in the last 7 days_
 
 **Recommended for Featured:**
-- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)** (ai, score 0.85) — _High completeness & health (0.95), Active updates (4 days ago), Strong momentum (0.9), Live demo homepage available, 3 star(s)_
-- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[portfolio](https://github.com/ALEVOLDON/portfolio)** (frontend, score 0.83) — _High completeness & health (0.95), Active updates (0 days ago), Strong momentum (0.88), Live demo homepage available, 2 star(s)_
-- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[reason-dub-controller](https://github.com/ALEVOLDON/reason-dub-controller)** (music, score 0.81) — _High completeness & health (0.95), Active updates (6 days ago), Strong momentum (0.84), Live demo homepage available, 1 star(s)_
+- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[Dump-Assistant-Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot)** (ai, score 0.85) — _High completeness & health (0.95), Active updates (5 days ago), Strong momentum (0.9), Live demo homepage available, 3 star(s)_
+- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[portfolio](https://github.com/ALEVOLDON/portfolio)** (frontend, score 0.83) — _High completeness & health (0.95), Active updates (1 days ago), Strong momentum (0.88), Live demo homepage available, 2 star(s)_
+- ![Recommended](https://img.shields.io/badge/-recommended-10B981?style=flat-square&logo=githubsponsors&logoColor=white) **[reason-dub-controller](https://github.com/ALEVOLDON/reason-dub-controller)** (music, score 0.81) — _High completeness & health (0.95), Active updates (7 days ago), Strong momentum (0.84), Live demo homepage available, 1 star(s)_
 
 **Attention Needed:**
-- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `My-first-three.js-app` (inactive for 2140 days)
-- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `BLAZE` (inactive for 750 days)
-- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `cosmic-portfolio` (inactive for 654 days)
+- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `My-first-three.js-app` (inactive for 2141 days)
+- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `BLAZE` (inactive for 751 days)
+- ![Attention](https://img.shields.io/badge/-attention-orange?style=flat-square&logo=dependabot&logoColor=white) `cosmic-portfolio` (inactive for 655 days)
 
 
 ---
