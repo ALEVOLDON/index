@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-21T11:15:47.581Z",
+  "generated_at": "2026-12-21T11:17:42.790Z",
   "ecosystem_stats": {
     "total_repos": 111,
     "total_stars": 24,
@@ -581,7 +581,7 @@
       "activity_score": 1,
       "momentum_score": 0.87,
       "recommendation_score": 0,
-      "days_inactive": 1
+      "days_inactive": 0
     },
     {
       "repo": "iphone-3d-website-starter",
