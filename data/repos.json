@@ -787,9 +787,9 @@
     "archived": true
   },
   {
-    "name": "full_roadmap_ai_enthusiast_2026",
+    "name": "full_roadmap_ai_enthusiast_2027",
     "stars": 6,
-    "updated_at": "2026-09-03",
+    "updated_at": "2026-12-20",
     "topics": [
       "agentic-workflows",
       "ai-roadmap",
@@ -813,8 +813,8 @@
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2025-07-24",
-    "homepage": "https://alevoldon.github.io/full_roadmap_ai_enthusiast_2026/",
-    "size": 1511,
+    "homepage": "https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/",
+    "size": 1793,
     "archived": false
   },
   {
@@ -970,7 +970,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-20",
     "topics": [
       "ai",
       "audio-development",
@@ -999,7 +999,7 @@
     "open_issues_count": 3,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 633,
+    "size": 644,
     "archived": false
   },
   {
@@ -1572,7 +1572,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-21",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1595,7 +1595,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 196294,
+    "size": 196299,
     "archived": false
   },
   {
