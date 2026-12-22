@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-21T11:18:48.191Z",
+  "generated_at": "2026-12-22T06:13:04.754Z",
   "ecosystem_stats": {
     "total_repos": 111,
     "total_stars": 24,
@@ -32,7 +32,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0,
-      "days_inactive": 115
+      "days_inactive": 116
     },
     {
       "repo": "3d-tic-tac-toe",
@@ -43,7 +43,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2147
+      "days_inactive": 2148
     },
     {
       "repo": "ableton",
@@ -54,7 +54,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3698
+      "days_inactive": 3699
     },
     {
       "repo": "AbletonLive9_RemoteScripts",
@@ -67,7 +67,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3563
+      "days_inactive": 3564
     },
     {
       "repo": "acid-synth",
@@ -78,7 +78,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.18,
-      "days_inactive": 414
+      "days_inactive": 415
     },
     {
       "repo": "ai-team-website",
@@ -91,7 +91,7 @@
       "activity_score": 1,
       "momentum_score": 0.7,
       "recommendation_score": 0.72,
-      "days_inactive": 3
+      "days_inactive": 4
     },
     {
       "repo": "ALEVOLDON",
@@ -99,10 +99,10 @@
       "secondary_categories": [],
       "suggested_category": "archive",
       "health_score": 0.55,
-      "activity_score": 0.85,
-      "momentum_score": 0.73,
+      "activity_score": 1,
+      "momentum_score": 0.85,
       "recommendation_score": 0,
-      "days_inactive": 19
+      "days_inactive": 0
     },
     {
       "repo": "alevoldon-lab",
@@ -117,7 +117,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.47,
-      "days_inactive": 98
+      "days_inactive": 99
     },
     {
       "repo": "Anti-Gravity-Landing",
@@ -130,7 +130,7 @@
       "activity_score": 0.2,
       "momentum_score": 0.08,
       "recommendation_score": 0.26,
-      "days_inactive": 321
+      "days_inactive": 322
     },
     {
       "repo": "app_p5js_demo",
@@ -141,7 +141,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1587
+      "days_inactive": 1588
     },
     {
       "repo": "audioplayer",
@@ -152,7 +152,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2018
+      "days_inactive": 2019
     },
     {
       "repo": "av-portfolio",
@@ -166,7 +166,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.72,
       "recommendation_score": 0.7,
-      "days_inactive": 10
+      "days_inactive": 11
     },
     {
       "repo": "Bidoo",
@@ -177,7 +177,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3313
+      "days_inactive": 3314
     },
     {
       "repo": "BLAZE",
@@ -188,7 +188,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.16,
-      "days_inactive": 756
+      "days_inactive": 757
     },
     {
       "repo": "bootstrap-bakery-master",
@@ -199,7 +199,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2331
+      "days_inactive": 2332
     },
     {
       "repo": "bot-manager-dashboard",
@@ -213,7 +213,7 @@
       "activity_score": 1,
       "momentum_score": 0.7,
       "recommendation_score": 0.71,
-      "days_inactive": 3
+      "days_inactive": 4
     },
     {
       "repo": "CineBlocker",
@@ -226,7 +226,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.21,
-      "days_inactive": 513
+      "days_inactive": 514
     },
     {
       "repo": "city-game",
@@ -237,7 +237,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2070
+      "days_inactive": 2071
     },
     {
       "repo": "CodeWizard",
@@ -248,7 +248,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.17,
-      "days_inactive": 637
+      "days_inactive": 638
     },
     {
       "repo": "codiFunExample",
@@ -259,7 +259,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2302
+      "days_inactive": 2303
     },
     {
       "repo": "ComUnity",
@@ -272,7 +272,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 590
+      "days_inactive": 591
     },
     {
       "repo": "cosmic-portfolio",
@@ -283,7 +283,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.17,
-      "days_inactive": 660
+      "days_inactive": 661
     },
     {
       "repo": "CS50-s-Web-Programming-with-Python-and-JavaScript",
@@ -296,7 +296,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1195
+      "days_inactive": 1196
     },
     {
       "repo": "CS50W---Lecture-3---Django",
@@ -310,7 +310,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1131
+      "days_inactive": 1132
     },
     {
       "repo": "cursor",
@@ -321,7 +321,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1769
+      "days_inactive": 1770
     },
     {
       "repo": "CV",
@@ -332,7 +332,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 754
+      "days_inactive": 755
     },
     {
       "repo": "cwa-documentation",
@@ -343,7 +343,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2380
+      "days_inactive": 2381
     },
     {
       "repo": "design-resources-for-developers",
@@ -356,7 +356,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2417
+      "days_inactive": 2418
     },
     {
       "repo": "developer-portfolios",
@@ -367,7 +367,7 @@
       "activity_score": 0.2,
       "momentum_score": 0.08,
       "recommendation_score": 0,
-      "days_inactive": 202
+      "days_inactive": 203
     },
     {
       "repo": "donbas-history",
@@ -380,7 +380,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.47,
-      "days_inactive": 94
+      "days_inactive": 95
     },
     {
       "repo": "Dump-Assistant-Bot",
@@ -394,7 +394,7 @@
       "activity_score": 1,
       "momentum_score": 0.9,
       "recommendation_score": 0.85,
-      "days_inactive": 3
+      "days_inactive": 4
     },
     {
       "repo": "duolingo",
@@ -405,7 +405,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1215
+      "days_inactive": 1216
     },
     {
       "repo": "EnvelopForLive",
@@ -416,7 +416,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3322
+      "days_inactive": 3323
     },
     {
       "repo": "first-ide-lab-js-intro-000",
@@ -427,7 +427,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2071
+      "days_inactive": 2072
     },
     {
       "repo": "FlatEarthMap",
@@ -438,7 +438,7 @@
       "activity_score": 0.7,
       "momentum_score": 0.43,
       "recommendation_score": 0.58,
-      "days_inactive": 61
+      "days_inactive": 62
     },
     {
       "repo": "frontend",
@@ -449,7 +449,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2433
+      "days_inactive": 2434
     },
     {
       "repo": "frontend-challenge",
@@ -460,7 +460,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3864
+      "days_inactive": 3865
     },
     {
       "repo": "full_roadmap_ai_enthusiast_2027",
@@ -484,7 +484,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1759
+      "days_inactive": 1760
     },
     {
       "repo": "gswp5.js-code",
@@ -495,7 +495,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2267
+      "days_inactive": 2268
     },
     {
       "repo": "gtwy-audio-archive",
@@ -508,7 +508,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.42,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "gulp-starter-kit",
@@ -519,7 +519,7 @@
       "activity_score": 0.45,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 98
+      "days_inactive": 99
     },
     {
       "repo": "habit-tracker",
@@ -532,7 +532,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.38,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "HACKATON-IT-NATION-2020",
@@ -543,7 +543,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2255
+      "days_inactive": 2256
     },
     {
       "repo": "HTML5-Semantic",
@@ -554,7 +554,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.17,
-      "days_inactive": 587
+      "days_inactive": 588
     },
     {
       "repo": "HUMAN",
@@ -565,7 +565,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.14,
-      "days_inactive": 2511
+      "days_inactive": 2512
     },
     {
       "repo": "index",
@@ -581,7 +581,7 @@
       "activity_score": 1,
       "momentum_score": 0.87,
       "recommendation_score": 0,
-      "days_inactive": 0
+      "days_inactive": 1
     },
     {
       "repo": "iphone-3d-website-starter",
@@ -592,7 +592,7 @@
       "activity_score": 0.45,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "javascript-intro-to-functions-lab-js-intro-000",
@@ -603,7 +603,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2066
+      "days_inactive": 2067
     },
     {
       "repo": "javascript-logging-lab-js-intro-000",
@@ -614,7 +614,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2070
+      "days_inactive": 2071
     },
     {
       "repo": "javascript-strings-lab-js-intro-000",
@@ -625,7 +625,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2069
+      "days_inactive": 2070
     },
     {
       "repo": "jmf-radio",
@@ -636,10 +636,10 @@
       ],
       "suggested_category": "creative",
       "health_score": 0.9,
-      "activity_score": 0.85,
-      "momentum_score": 0.6,
-      "recommendation_score": 0.69,
-      "days_inactive": 19
+      "activity_score": 1,
+      "momentum_score": 0.72,
+      "recommendation_score": 0.76,
+      "days_inactive": 0
     },
     {
       "repo": "joomhost_superman",
@@ -650,7 +650,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2511
+      "days_inactive": 2512
     },
     {
       "repo": "jukrainian",
@@ -661,7 +661,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.17,
-      "days_inactive": 584
+      "days_inactive": 585
     },
     {
       "repo": "JW-Modules",
@@ -672,7 +672,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3311
+      "days_inactive": 3312
     },
     {
       "repo": "learn-co-sandbox",
@@ -683,7 +683,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2071
+      "days_inactive": 2072
     },
     {
       "repo": "learning-area",
@@ -694,7 +694,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1890
+      "days_inactive": 1891
     },
     {
       "repo": "link",
@@ -705,7 +705,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3372
+      "days_inactive": 3373
     },
     {
       "repo": "m4l-connection-kit",
@@ -716,7 +716,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3394
+      "days_inactive": 3395
     },
     {
       "repo": "madDog",
@@ -727,7 +727,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2364
+      "days_inactive": 2365
     },
     {
       "repo": "magenta",
@@ -738,7 +738,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3204
+      "days_inactive": 3205
     },
     {
       "repo": "Marathon-GoIT",
@@ -749,7 +749,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2379
+      "days_inactive": 2380
     },
     {
       "repo": "Markdown",
@@ -760,7 +760,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.09,
-      "days_inactive": 2384
+      "days_inactive": 2385
     },
     {
       "repo": "MAVIC",
@@ -771,7 +771,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1772
+      "days_inactive": 1773
     },
     {
       "repo": "Minesweeper",
@@ -782,7 +782,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.12,
-      "days_inactive": 2337
+      "days_inactive": 2338
     },
     {
       "repo": "MJSB",
@@ -793,7 +793,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2327
+      "days_inactive": 2328
     },
     {
       "repo": "ML_modules",
@@ -806,7 +806,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3313
+      "days_inactive": 3314
     },
     {
       "repo": "Modern-Portfolio-Website",
@@ -819,7 +819,7 @@
       "activity_score": 0.2,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 265
+      "days_inactive": 266
     },
     {
       "repo": "modern_js_udemy_projects",
@@ -830,7 +830,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2569
+      "days_inactive": 2570
     },
     {
       "repo": "Modular-Genesis",
@@ -844,7 +844,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.79,
       "recommendation_score": 0.8,
-      "days_inactive": 19
+      "days_inactive": 20
     },
     {
       "repo": "movieinfo",
@@ -855,7 +855,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1774
+      "days_inactive": 1775
     },
     {
       "repo": "MS-Modules",
@@ -866,7 +866,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3311
+      "days_inactive": 3312
     },
     {
       "repo": "my-app-vr84-bootcamp",
@@ -877,7 +877,7 @@
       "activity_score": 0.45,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 98
+      "days_inactive": 99
     },
     {
       "repo": "My-first-three.js-app",
@@ -888,7 +888,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2146
+      "days_inactive": 2147
     },
     {
       "repo": "obsidian_posts_smart_tags",
@@ -902,7 +902,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.73,
       "recommendation_score": 0.68,
-      "days_inactive": 21
+      "days_inactive": 22
     },
     {
       "repo": "point-cloud-surface",
@@ -913,7 +913,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.76,
       "recommendation_score": 0.72,
-      "days_inactive": 19
+      "days_inactive": 20
     },
     {
       "repo": "portfolio",
@@ -926,7 +926,7 @@
       "activity_score": 1,
       "momentum_score": 0.88,
       "recommendation_score": 0.83,
-      "days_inactive": 0
+      "days_inactive": 1
     },
     {
       "repo": "Prototypes",
@@ -937,7 +937,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.14,
-      "days_inactive": 585
+      "days_inactive": 586
     },
     {
       "repo": "push-interface",
@@ -948,7 +948,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3322
+      "days_inactive": 3323
     },
     {
       "repo": "pwa_app",
@@ -961,7 +961,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1055
+      "days_inactive": 1056
     },
     {
       "repo": "Rack",
@@ -974,7 +974,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3310
+      "days_inactive": 3311
     },
     {
       "repo": "reason-dub-controller",
@@ -989,7 +989,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.72,
       "recommendation_score": 0.74,
-      "days_inactive": 12
+      "days_inactive": 13
     },
     {
       "repo": "relationship-test-app",
@@ -1002,7 +1002,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.38,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "reponsive-web-design-bootcamp",
@@ -1013,7 +1013,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1904
+      "days_inactive": 1905
     },
     {
       "repo": "riverstrike",
@@ -1026,7 +1026,7 @@
       "activity_score": 0.2,
       "momentum_score": 0.08,
       "recommendation_score": 0.3,
-      "days_inactive": 304
+      "days_inactive": 305
     },
     {
       "repo": "RJModules",
@@ -1037,7 +1037,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3310
+      "days_inactive": 3311
     },
     {
       "repo": "Sass-Crash-Course",
@@ -1048,7 +1048,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2392
+      "days_inactive": 2393
     },
     {
       "repo": "Scandi",
@@ -1059,7 +1059,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1585
+      "days_inactive": 1586
     },
     {
       "repo": "sc_liked_to_playlist_web",
@@ -1072,7 +1072,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.16,
-      "days_inactive": 614
+      "days_inactive": 615
     },
     {
       "repo": "Signal-Lattice",
@@ -1085,7 +1085,7 @@
       "activity_score": 0.2,
       "momentum_score": 0.08,
       "recommendation_score": 0.26,
-      "days_inactive": 317
+      "days_inactive": 318
     },
     {
       "repo": "skills-based-javascript-intro-to-flow-control-js-intro-000",
@@ -1096,7 +1096,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2067
+      "days_inactive": 2068
     },
     {
       "repo": "Smart-Daw-Landing-React",
@@ -1110,7 +1110,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.26,
       "recommendation_score": 0.52,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "SmartFridge-Telemetry-Kiosk",
@@ -1121,7 +1121,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.58,
       "recommendation_score": 0.66,
-      "days_inactive": 19
+      "days_inactive": 20
     },
     {
       "repo": "Social-Network-Theme-With-Sass",
@@ -1132,7 +1132,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 585
+      "days_inactive": 586
     },
     {
       "repo": "solar-roof",
@@ -1143,7 +1143,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.47,
-      "days_inactive": 178
+      "days_inactive": 179
     },
     {
       "repo": "soundcloud-likes-downloader",
@@ -1154,7 +1154,7 @@
       "activity_score": 0,
       "momentum_score": 0.02,
       "recommendation_score": 0.21,
-      "days_inactive": 616
+      "days_inactive": 617
     },
     {
       "repo": "SPA-Eurorack-Market-Guide",
@@ -1167,7 +1167,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.26,
       "recommendation_score": 0.52,
-      "days_inactive": 100
+      "days_inactive": 101
     },
     {
       "repo": "tools",
@@ -1178,7 +1178,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2947
+      "days_inactive": 2948
     },
     {
       "repo": "Travel-to",
@@ -1189,7 +1189,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2161
+      "days_inactive": 2162
     },
     {
       "repo": "trowaSoft-VCV",
@@ -1200,7 +1200,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3310
+      "days_inactive": 3311
     },
     {
       "repo": "UPS-ExeGate-SpecialPro-UNB-1200",
@@ -1211,7 +1211,7 @@
       "activity_score": 1,
       "momentum_score": 0.7,
       "recommendation_score": 0.71,
-      "days_inactive": 4
+      "days_inactive": 5
     },
     {
       "repo": "vanillawebprojects",
@@ -1222,7 +1222,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 2382
+      "days_inactive": 2383
     },
     {
       "repo": "vcv-gratrix",
@@ -1233,7 +1233,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3311
+      "days_inactive": 3312
     },
     {
       "repo": "VCV-Rack-Plugins",
@@ -1244,7 +1244,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3312
+      "days_inactive": 3313
     },
     {
       "repo": "vcvrackplugins_dekstop",
@@ -1255,7 +1255,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 3315
+      "days_inactive": 3316
     },
     {
       "repo": "water-map-donetsk",
@@ -1269,7 +1269,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 459
+      "days_inactive": 460
     },
     {
       "repo": "web-hero-modular",
@@ -1283,7 +1283,7 @@
       "activity_score": 0.85,
       "momentum_score": 0.61,
       "recommendation_score": 0.73,
-      "days_inactive": 19
+      "days_inactive": 20
     },
     {
       "repo": "webaudio_visualizer",
@@ -1294,7 +1294,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0.07,
-      "days_inactive": 2144
+      "days_inactive": 2145
     },
     {
       "repo": "WindyCheck_bot",
@@ -1307,7 +1307,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.45,
-      "days_inactive": 143
+      "days_inactive": 144
     },
     {
       "repo": "zaverstay-2",
@@ -1318,7 +1318,7 @@
       "activity_score": 0,
       "momentum_score": 0,
       "recommendation_score": 0,
-      "days_inactive": 1941
+      "days_inactive": 1942
     },
     {
       "repo": "ZERO-GRAVITY",
@@ -1332,7 +1332,7 @@
       "activity_score": 0.45,
       "momentum_score": 0.24,
       "recommendation_score": 0.47,
-      "days_inactive": 100
+      "days_inactive": 101
     }
   ],
   "rising_projects": [
@@ -1348,28 +1348,28 @@
       "momentum_score": 0.9,
       "activity_score": 1,
       "primary_category": "ai",
-      "reason": "Revived project with recent active pushes (3 days ago, momentum 0.9)"
+      "reason": "Revived project with recent active pushes (4 days ago, momentum 0.9)"
     },
     {
       "repo": "portfolio",
       "momentum_score": 0.88,
       "activity_score": 1,
       "primary_category": "frontend",
-      "reason": "Revived project with recent active pushes (0 days ago, momentum 0.88)"
+      "reason": "Revived project with recent active pushes (1 days ago, momentum 0.88)"
     },
     {
       "repo": "Modular-Genesis",
       "momentum_score": 0.79,
       "activity_score": 0.85,
       "primary_category": "music",
-      "reason": "Revived project with recent active pushes (19 days ago, momentum 0.79)"
+      "reason": "Revived project with recent active pushes (20 days ago, momentum 0.79)"
     },
     {
       "repo": "point-cloud-surface",
       "momentum_score": 0.76,
       "activity_score": 0.85,
       "primary_category": "creative",
-      "reason": "Revived project with recent active pushes (19 days ago, momentum 0.76)"
+      "reason": "Revived project with recent active pushes (20 days ago, momentum 0.76)"
     }
   ],
   "featured_recommendations": [
@@ -1379,7 +1379,7 @@
       "primary_category": "ai",
       "reasons": [
         "High completeness & health (0.95)",
-        "Active updates (3 days ago)",
+        "Active updates (4 days ago)",
         "Strong momentum (0.9)",
         "Live demo homepage available",
         "3 star(s)"
@@ -1391,10 +1391,21 @@
       "primary_category": "frontend",
       "reasons": [
         "High completeness & health (0.95)",
-        "Active updates (0 days ago)",
+        "Active updates (1 days ago)",
         "Strong momentum (0.88)",
         "Live demo homepage available",
         "2 star(s)"
+      ]
+    },
+    {
+      "repo": "jmf-radio",
+      "recommendation_score": 0.76,
+      "primary_category": "creative",
+      "reasons": [
+        "High completeness & health (0.9)",
+        "Active updates (0 days ago)",
+        "Strong momentum (0.72)",
+        "1 star(s)"
       ]
     },
     {
@@ -1403,7 +1414,7 @@
       "primary_category": "music",
       "reasons": [
         "High completeness & health (0.95)",
-        "Active updates (12 days ago)",
+        "Active updates (13 days ago)",
         "Strong momentum (0.72)",
         "Live demo homepage available",
         "1 star(s)"
@@ -1415,64 +1426,53 @@
       "primary_category": "music",
       "reasons": [
         "High completeness & health (0.95)",
-        "Active updates (19 days ago)",
+        "Active updates (20 days ago)",
         "Strong momentum (0.61)",
         "Live demo homepage available",
         "2 star(s)"
-      ]
-    },
-    {
-      "repo": "ai-team-website",
-      "recommendation_score": 0.72,
-      "primary_category": "ai",
-      "reasons": [
-        "High completeness & health (0.85)",
-        "Active updates (3 days ago)",
-        "Strong momentum (0.7)",
-        "Live demo homepage available"
       ]
     }
   ],
   "neglected_repos": [
     {
       "name": "My-first-three.js-app",
-      "days_inactive": 2146
+      "days_inactive": 2147
     },
     {
       "name": "BLAZE",
-      "days_inactive": 756
+      "days_inactive": 757
     },
     {
       "name": "cosmic-portfolio",
-      "days_inactive": 660
+      "days_inactive": 661
     },
     {
       "name": "CodeWizard",
-      "days_inactive": 637
+      "days_inactive": 638
     },
     {
       "name": "soundcloud-likes-downloader",
-      "days_inactive": 616
+      "days_inactive": 617
     },
     {
       "name": "sc_liked_to_playlist_web",
-      "days_inactive": 614
+      "days_inactive": 615
     },
     {
       "name": "HTML5-Semantic",
-      "days_inactive": 587
+      "days_inactive": 588
     },
     {
       "name": "jukrainian",
-      "days_inactive": 584
+      "days_inactive": 585
     },
     {
       "name": "CineBlocker",
-      "days_inactive": 513
+      "days_inactive": 514
     },
     {
       "name": "acid-synth",
-      "days_inactive": 414
+      "days_inactive": 415
     }
   ],
   "suggestions": [
