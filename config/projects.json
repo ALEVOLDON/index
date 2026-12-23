@@ -194,22 +194,6 @@
           "notes": "Auto-discovered (description-based)",
           "custom_description": "Music nonprofit organization established in Ukraine, focused on the development of the Ukrainian underground scene.",
           "custom_badges": ""
-        },
-        {
-          "name": "HTML5-Semantic",
-          "featured": false,
-          "priority": 2,
-          "notes": "Auto-discovered (description-based)",
-          "custom_description": "HTML5 Semantic Tags: What Are They & How To Use Them!",
-          "custom_badges": ""
-        },
-        {
-          "name": "BLAZE",
-          "featured": false,
-          "priority": 1,
-          "notes": "Auto-discovered (description-based)",
-          "custom_description": "BlazeLeaf (BLAZE): Landing page for a blockchain token project.",
-          "custom_badges": ""
         }
       ]
     },
@@ -273,14 +257,6 @@
           "notes": "",
           "custom_description": "Arcade scrolling shooter (mobile-first).",
           "custom_badges": "![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Phaser](https://img.shields.io/badge/Phaser-E34F26?style=flat-square&logo=phaser&logoColor=white)"
-        },
-        {
-          "name": "My-first-three.js-app",
-          "featured": false,
-          "priority": 3,
-          "notes": "",
-          "custom_description": "First steps in 3D web.",
-          "custom_badges": "![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)"
         },
         {
           "name": "av-portfolio",
@@ -454,6 +430,30 @@
           "notes": "Auto-discovered (description-based)",
           "custom_description": "Map visualization app to track atmospheric air quality and monitoring stations in the city.",
           "custom_badges": ""
+        },
+        {
+          "name": "BLAZE",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered (description-based)",
+          "custom_description": "BlazeLeaf (BLAZE): Landing page for a blockchain token project.",
+          "custom_badges": ""
+        },
+        {
+          "name": "HTML5-Semantic",
+          "featured": false,
+          "priority": 2,
+          "notes": "Auto-discovered (description-based)",
+          "custom_description": "HTML5 Semantic Tags: What Are They & How To Use Them!",
+          "custom_badges": ""
+        },
+        {
+          "name": "My-first-three.js-app",
+          "featured": false,
+          "priority": 3,
+          "notes": "Archived Project",
+          "custom_description": "First steps in 3D web.",
+          "custom_badges": "![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)"
         }
       ]
     }

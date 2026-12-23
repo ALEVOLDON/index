@@ -33,7 +33,7 @@
     "created_at": "2021-02-03",
     "homepage": "",
     "size": 7761,
-    "archived": false
+    "archived": true
   },
   {
     "name": "ableton",
@@ -51,7 +51,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 380,
-    "archived": false
+    "archived": true
   },
   {
     "name": "AbletonLive9_RemoteScripts",
@@ -69,12 +69,12 @@
     "created_at": "2017-11-28",
     "homepage": "http://julienbayle.net/ableton-live-9-midi-remote-scripts/",
     "size": 3794,
-    "archived": false
+    "archived": true
   },
   {
     "name": "acid-synth",
     "stars": 0,
-    "updated_at": "2025-11-02",
+    "updated_at": "2026-12-22",
     "topics": [
       "audio-dsp",
       "oscilloscope",
@@ -88,12 +88,12 @@
     "fork": false,
     "description": "Interactive acid bassline synthesizer with PySide6: real-time DSP, ADSR envelope & oscilloscope",
     "language": "Python",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2025-11-02",
     "homepage": "",
-    "size": 74,
+    "size": 77,
     "archived": false
   },
   {
@@ -133,7 +133,14 @@
     "name": "ALEVOLDON",
     "stars": 0,
     "updated_at": "2026-12-22",
-    "topics": [],
+    "topics": [
+      "ai-agents",
+      "creative-coding",
+      "profile-readme",
+      "threejs",
+      "web-audio",
+      "webgl"
+    ],
     "tracked": false,
     "category": null,
     "fork": false,
@@ -179,7 +186,7 @@
   {
     "name": "Anti-Gravity-Landing",
     "stars": 0,
-    "updated_at": "2026-02-03",
+    "updated_at": "2026-12-22",
     "topics": [
       "creative-coding",
       "interactive-ui",
@@ -192,12 +199,12 @@
     "fork": false,
     "description": "Interactive physics-driven landing page where interface elements react to gravity & collisions",
     "language": "HTML",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-02-03",
     "homepage": "https://antigravitylanding.netlify.app/",
-    "size": 10,
+    "size": 12,
     "archived": false
   },
   {
@@ -234,12 +241,12 @@
     "created_at": "2021-06-12",
     "homepage": "",
     "size": 27869,
-    "archived": false
+    "archived": true
   },
   {
     "name": "av-portfolio",
     "stars": 1,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-22",
     "topics": [
       "audio-visual",
       "audioworklet",
@@ -260,12 +267,12 @@
     "fork": false,
     "description": "AV // LAB — Interactive Audio-Visual Portfolio for Cycling '74 Max 9 / Jitter / RNBO (Three.js GLSL + Web Audio / AudioWorklet)",
     "language": "Max",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-12-11",
     "homepage": "https://alevoldon.github.io/av-portfolio/",
-    "size": 547,
+    "size": 549,
     "archived": false
   },
   {
@@ -284,7 +291,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 28180,
-    "archived": false
+    "archived": true
   },
   {
     "name": "BLAZE",
@@ -292,7 +299,7 @@
     "updated_at": "2024-11-25",
     "topics": [],
     "tracked": true,
-    "category": "frontend",
+    "category": "archive",
     "fork": false,
     "description": "BlazeLeaf (BLAZE): A token symbolizing the fiery growth of blockchain and the cannabis industry.",
     "language": "HTML",
@@ -302,7 +309,7 @@
     "created_at": "2024-11-24",
     "homepage": "",
     "size": 41,
-    "archived": false
+    "archived": true
   },
   {
     "name": "bootstrap-bakery-master",
@@ -398,7 +405,14 @@
     "name": "CodeWizard",
     "stars": 0,
     "updated_at": "2025-03-24",
-    "topics": [],
+    "topics": [
+      "creative-coding",
+      "css",
+      "dark-theme",
+      "portfolio",
+      "terminal-ui",
+      "vaporwave"
+    ],
     "tracked": true,
     "category": "frontend",
     "fork": false,
@@ -452,7 +466,14 @@
     "name": "cosmic-portfolio",
     "stars": 0,
     "updated_at": "2025-03-01",
-    "topics": [],
+    "topics": [
+      "animations",
+      "creative-coding",
+      "css",
+      "interactive-ui",
+      "portfolio",
+      "space-theme"
+    ],
     "tracked": true,
     "category": "frontend",
     "fork": false,
@@ -572,7 +593,7 @@
     "created_at": "2020-05-09",
     "homepage": "",
     "size": 803,
-    "archived": false
+    "archived": true
   },
   {
     "name": "developer-portfolios",
@@ -695,7 +716,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 30896,
-    "archived": false
+    "archived": true
   },
   {
     "name": "first-ide-lab-js-intro-000",
@@ -851,12 +872,12 @@
     "created_at": "2021-03-16",
     "homepage": "",
     "size": 1212,
-    "archived": false
+    "archived": true
   },
   {
     "name": "gtwy-audio-archive",
     "stars": 0,
-    "updated_at": "2026-09-12",
+    "updated_at": "2026-12-22",
     "topics": [
       "audio-streaming",
       "bandcamp",
@@ -869,12 +890,12 @@
     "fork": false,
     "description": "Curated web archive & player for GTWY music releases streaming from Bandcamp",
     "language": "JavaScript",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-02-27",
     "homepage": "",
-    "size": 4627,
+    "size": 4630,
     "archived": false
   },
   {
@@ -898,19 +919,29 @@
   {
     "name": "habit-tracker",
     "stars": 0,
-    "updated_at": "2026-09-12",
-    "topics": [],
+    "updated_at": "2026-12-22",
+    "topics": [
+      "express",
+      "fullstack",
+      "habit-tracker",
+      "jwt",
+      "mongodb",
+      "nodejs",
+      "productivity",
+      "react",
+      "vite"
+    ],
     "tracked": true,
     "category": "productivity",
     "fork": false,
     "description": "Habit tracking app built with Node.js, MongoDB, React and Vite. Track, mark, and manage your habits easily.  Topics: habit-tracker, fullstack, nodejs, express, mongodb, react, vite, jwt, productivity",
     "language": "JavaScript",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2025-03-25",
     "homepage": "https://habit-tracker-gtwy.netlify.app/",
-    "size": 242,
+    "size": 245,
     "archived": false
   },
   {
@@ -937,7 +968,7 @@
     "updated_at": "2025-05-13",
     "topics": [],
     "tracked": true,
-    "category": "frontend",
+    "category": "archive",
     "fork": false,
     "description": "HTML5 Semantic Tags: What Are They & How To Use Them!",
     "language": "CSS",
@@ -947,7 +978,7 @@
     "created_at": "2020-05-18",
     "homepage": "https://alevoldon.github.io/HTML5-Semantic/",
     "size": 17,
-    "archived": false
+    "archived": true
   },
   {
     "name": "HUMAN",
@@ -965,12 +996,12 @@
     "created_at": "2019-10-25",
     "homepage": "https://alevoldon.github.io/HUMAN/",
     "size": 400,
-    "archived": false
+    "archived": true
   },
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-22",
     "topics": [
       "ai",
       "audio-development",
@@ -999,7 +1030,7 @@
     "open_issues_count": 3,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 666,
+    "size": 689,
     "archived": false
   },
   {
@@ -1127,7 +1158,14 @@
     "name": "jukrainian",
     "stars": 0,
     "updated_at": "2025-05-16",
-    "topics": [],
+    "topics": [
+      "html",
+      "music",
+      "nonprofit",
+      "ukraine",
+      "underground-music",
+      "website"
+    ],
     "tracked": true,
     "category": "frontend",
     "fork": false,
@@ -1157,7 +1195,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 23424,
-    "archived": false
+    "archived": true
   },
   {
     "name": "learn-co-sandbox",
@@ -1211,7 +1249,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 1768,
-    "archived": false
+    "archived": true
   },
   {
     "name": "m4l-connection-kit",
@@ -1229,7 +1267,7 @@
     "created_at": "2017-11-28",
     "homepage": "https://www.ableton.com/en/packs/connection-kit/",
     "size": 499,
-    "archived": false
+    "archived": true
   },
   {
     "name": "madDog",
@@ -1247,7 +1285,7 @@
     "created_at": "2020-06-29",
     "homepage": "",
     "size": 22,
-    "archived": false
+    "archived": true
   },
   {
     "name": "magenta",
@@ -1265,7 +1303,7 @@
     "created_at": "2018-03-14",
     "homepage": "",
     "size": 27194,
-    "archived": false
+    "archived": true
   },
   {
     "name": "Marathon-GoIT",
@@ -1301,7 +1339,7 @@
     "created_at": "2020-06-11",
     "homepage": "",
     "size": 5,
-    "archived": false
+    "archived": true
   },
   {
     "name": "MAVIC",
@@ -1337,7 +1375,7 @@
     "created_at": "2020-07-28",
     "homepage": "",
     "size": 13,
-    "archived": false
+    "archived": true
   },
   {
     "name": "MJSB",
@@ -1373,7 +1411,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 2829,
-    "archived": false
+    "archived": true
   },
   {
     "name": "Modern-Portfolio-Website",
@@ -1474,7 +1512,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 260,
-    "archived": false
+    "archived": true
   },
   {
     "name": "my-app-vr84-bootcamp",
@@ -1500,7 +1538,7 @@
     "updated_at": "2021-02-04",
     "topics": [],
     "tracked": true,
-    "category": "creative",
+    "category": "archive",
     "fork": false,
     "description": "",
     "language": "JavaScript",
@@ -1510,7 +1548,7 @@
     "created_at": "2021-02-04",
     "homepage": "",
     "size": 244,
-    "archived": false
+    "archived": true
   },
   {
     "name": "obsidian_posts_smart_tags",
@@ -1572,7 +1610,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-22",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1595,7 +1633,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 196301,
+    "size": 196306,
     "archived": false
   },
   {
@@ -1614,7 +1652,7 @@
     "created_at": "2020-04-26",
     "homepage": "https://alevoldon.github.io/Prototypes/",
     "size": 82,
-    "archived": false
+    "archived": true
   },
   {
     "name": "push-interface",
@@ -1632,7 +1670,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 4077,
-    "archived": false
+    "archived": true
   },
   {
     "name": "pwa_app",
@@ -1668,7 +1706,7 @@
     "created_at": "2017-11-28",
     "homepage": "http://vcvrack.com/",
     "size": 1957,
-    "archived": false
+    "archived": true
   },
   {
     "name": "reason-dub-controller",
@@ -1703,19 +1741,25 @@
   {
     "name": "relationship-test-app",
     "stars": 0,
-    "updated_at": "2026-09-12",
-    "topics": [],
+    "updated_at": "2026-12-22",
+    "topics": [
+      "interactive-ui",
+      "personality-test",
+      "quiz",
+      "typescript",
+      "web-app"
+    ],
     "tracked": true,
     "category": "frontend",
     "fork": false,
     "description": "A sleek web app that helps you discover—and embrace—your dominant personality style in relationships. Built with modern tools and packed with features, it’s your go-to for self-insight (and a bit of fun).",
     "language": "TypeScript",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2025-05-12",
     "homepage": "https://relationship-test-app.netlify.app/",
-    "size": 317,
+    "size": 319,
     "archived": false
   },
   {
@@ -1781,7 +1825,7 @@
     "created_at": "2017-11-28",
     "homepage": "https://github.com/Miserlou/RJModules",
     "size": 233,
-    "archived": false
+    "archived": true
   },
   {
     "name": "Sass-Crash-Course",
@@ -1823,7 +1867,15 @@
     "name": "sc_liked_to_playlist_web",
     "stars": 0,
     "updated_at": "2025-04-16",
-    "topics": [],
+    "topics": [
+      "audio",
+      "downloader",
+      "mp3",
+      "playlist",
+      "python",
+      "soundcloud",
+      "web-player"
+    ],
     "tracked": true,
     "category": "music",
     "fork": false,
@@ -1840,7 +1892,7 @@
   {
     "name": "Signal-Lattice",
     "stars": 0,
-    "updated_at": "2026-02-07",
+    "updated_at": "2026-12-22",
     "topics": [
       "interactive-audio",
       "javascript",
@@ -1853,12 +1905,12 @@
     "fork": false,
     "description": "Browser-based digital musical instrument & signal-state control interface",
     "language": "JavaScript",
-    "license": "",
+    "license": "MIT",
     "forks_count": 0,
     "open_issues_count": 0,
     "created_at": "2026-02-07",
     "homepage": "https://signal-lattice.netlify.app/",
-    "size": 54,
+    "size": 56,
     "archived": false
   },
   {
@@ -1980,7 +2032,14 @@
     "name": "soundcloud-likes-downloader",
     "stars": 1,
     "updated_at": "2025-04-14",
-    "topics": [],
+    "topics": [
+      "audio",
+      "downloader",
+      "gui",
+      "music",
+      "python",
+      "soundcloud"
+    ],
     "tracked": true,
     "category": "music",
     "fork": false,
@@ -2038,7 +2097,7 @@
     "created_at": "2018-12-10",
     "homepage": "",
     "size": 56670,
-    "archived": false
+    "archived": true
   },
   {
     "name": "Travel-to",
@@ -2056,7 +2115,7 @@
     "created_at": "2021-01-20",
     "homepage": "",
     "size": 2,
-    "archived": false
+    "archived": true
   },
   {
     "name": "trowaSoft-VCV",
@@ -2074,7 +2133,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 76,
-    "archived": false
+    "archived": true
   },
   {
     "name": "UPS-ExeGate-SpecialPro-UNB-1200",
@@ -2139,7 +2198,7 @@
     "created_at": "2017-11-28",
     "homepage": "http://gratrix.net/vcvrack",
     "size": 2282,
-    "archived": false
+    "archived": true
   },
   {
     "name": "VCV-Rack-Plugins",
@@ -2157,7 +2216,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 125200,
-    "archived": false
+    "archived": true
   },
   {
     "name": "vcvrackplugins_dekstop",
@@ -2175,7 +2234,7 @@
     "created_at": "2017-11-28",
     "homepage": "",
     "size": 344,
-    "archived": false
+    "archived": true
   },
   {
     "name": "water-map-donetsk",
@@ -2249,7 +2308,7 @@
     "created_at": "2021-02-06",
     "homepage": "",
     "size": 18253,
-    "archived": false
+    "archived": true
   },
   {
     "name": "WindyCheck_bot",
