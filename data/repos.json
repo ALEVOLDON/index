@@ -1001,7 +1001,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "topics": [
       "ai",
       "audio-development",
@@ -1030,7 +1030,7 @@
     "open_issues_count": 3,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 689,
+    "size": 702,
     "archived": false
   },
   {
@@ -1108,7 +1108,7 @@
   {
     "name": "jmf-radio",
     "stars": 1,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "topics": [
       "blender3d",
       "cyberpunk",
@@ -1133,7 +1133,7 @@
     "open_issues_count": 0,
     "created_at": "2026-08-16",
     "homepage": "",
-    "size": 34434,
+    "size": 36005,
     "archived": false
   },
   {
@@ -1610,7 +1610,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1633,7 +1633,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 196306,
+    "size": 196308,
     "archived": false
   },
   {
@@ -1891,7 +1891,7 @@
   },
   {
     "name": "Signal-Lattice",
-    "stars": 0,
+    "stars": 1,
     "updated_at": "2026-12-22",
     "topics": [
       "interactive-audio",
