@@ -157,7 +157,7 @@
   {
     "name": "alevoldon-lab",
     "stars": 0,
-    "updated_at": "2026-09-14",
+    "updated_at": "2026-12-28",
     "topics": [
       "3d",
       "creative-coding",
@@ -180,7 +180,7 @@
     "open_issues_count": 0,
     "created_at": "2026-08-21",
     "homepage": "https://alevoldon.github.io/alevoldon-lab/",
-    "size": 859,
+    "size": 1015,
     "archived": false
   },
   {
@@ -620,8 +620,8 @@
   },
   {
     "name": "donbas-history",
-    "stars": 0,
-    "updated_at": "2026-09-18",
+    "stars": 1,
+    "updated_at": "2026-12-28",
     "topics": [
       "archaeology",
       "bilingual",
@@ -649,7 +649,7 @@
     "open_issues_count": 0,
     "created_at": "2026-09-15",
     "homepage": "https://alevoldon.github.io/donbas-history/",
-    "size": 142093,
+    "size": 142235,
     "archived": false
   },
   {
@@ -877,7 +877,7 @@
   {
     "name": "gtwy-audio-archive",
     "stars": 0,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-28",
     "topics": [
       "audio-streaming",
       "bandcamp",
@@ -895,7 +895,7 @@
     "open_issues_count": 0,
     "created_at": "2026-02-27",
     "homepage": "",
-    "size": 4630,
+    "size": 4645,
     "archived": false
   },
   {
@@ -1001,7 +1001,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "topics": [
       "ai",
       "audio-development",
@@ -1030,7 +1030,7 @@
     "open_issues_count": 4,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 751,
+    "size": 761,
     "archived": false
   },
   {
@@ -1452,7 +1452,7 @@
   {
     "name": "Modular-Genesis",
     "stars": 4,
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-28",
     "topics": [
       "ableton-live",
       "astro",
@@ -1475,7 +1475,7 @@
     "open_issues_count": 0,
     "created_at": "2026-03-13",
     "homepage": "https://modular-genesis.netlify.app/",
-    "size": 2537,
+    "size": 2567,
     "archived": false
   },
   {
@@ -1610,7 +1610,7 @@
   {
     "name": "portfolio",
     "stars": 2,
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "topics": [
       "developer-portfolio",
       "frontend",
@@ -1633,7 +1633,7 @@
     "open_issues_count": 0,
     "created_at": "2025-11-28",
     "homepage": "https://alevoldon.com/",
-    "size": 196321,
+    "size": 196326,
     "archived": false
   },
   {
@@ -1741,7 +1741,7 @@
   {
     "name": "relationship-test-app",
     "stars": 0,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-28",
     "topics": [
       "interactive-ui",
       "personality-test",
@@ -1759,7 +1759,7 @@
     "open_issues_count": 0,
     "created_at": "2025-05-12",
     "homepage": "https://relationship-test-app.netlify.app/",
-    "size": 319,
+    "size": 417,
     "archived": false
   },
   {
@@ -1934,7 +1934,7 @@
   {
     "name": "Smart-Daw-Landing-React",
     "stars": 1,
-    "updated_at": "2026-09-12",
+    "updated_at": "2026-12-28",
     "topics": [
       "ai-audio",
       "frontend",
@@ -1952,7 +1952,7 @@
     "open_issues_count": 0,
     "created_at": "2025-09-25",
     "homepage": "https://alevoldon.github.io/Smart-Daw-Landing-React/",
-    "size": 80,
+    "size": 151,
     "archived": false
   },
   {
@@ -2056,7 +2056,7 @@
   {
     "name": "SPA-Eurorack-Market-Guide",
     "stars": 1,
-    "updated_at": "2026-09-12",
+    "updated_at": "2026-12-28",
     "topics": [
       "calculator",
       "chartjs",
@@ -2078,7 +2078,7 @@
     "open_issues_count": 0,
     "created_at": "2026-07-07",
     "homepage": "https://alevoldon.github.io/SPA-Eurorack-Market-Guide/",
-    "size": 106,
+    "size": 122,
     "archived": false
   },
   {
@@ -2361,7 +2361,7 @@
   {
     "name": "ZERO-GRAVITY",
     "stars": 0,
-    "updated_at": "2026-09-12",
+    "updated_at": "2026-12-28",
     "topics": [
       "audio-system",
       "gamified-learning",
@@ -2380,7 +2380,7 @@
     "open_issues_count": 0,
     "created_at": "2026-02-05",
     "homepage": "https://zer0gravity.netlify.app/",
-    "size": 1522,
+    "size": 1575,
     "archived": false
   }
 ]
