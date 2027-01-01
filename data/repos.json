@@ -276,6 +276,35 @@
     "archived": false
   },
   {
+    "name": "behringer-live-rig",
+    "stars": 0,
+    "updated_at": "2026-12-31",
+    "topics": [
+      "behringer",
+      "bilingual",
+      "dawless",
+      "drum-machine",
+      "landing-page",
+      "live-electronic",
+      "static-site",
+      "synthesizer",
+      "techno",
+      "web-audio-api"
+    ],
+    "tracked": true,
+    "category": "frontend",
+    "fork": false,
+    "description": "Bilingual (RU/EN) landing page for an all-Behringer DAWless live electronic music rig with routing diagram, 4 builds, Web Audio groove preview, and 22 verified product links.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-31",
+    "homepage": "https://alevoldon.github.io/behringer-live-rig/",
+    "size": 2330,
+    "archived": false
+  },
+  {
     "name": "Bidoo",
     "stars": 0,
     "updated_at": "2017-11-25",
@@ -701,6 +730,24 @@
     "archived": true
   },
   {
+    "name": "elena-new-year-2027",
+    "stars": 0,
+    "updated_at": "2026-12-31",
+    "topics": [],
+    "tracked": true,
+    "category": "archive",
+    "fork": false,
+    "description": "Interactive New Year 2027 (Silvester) greeting card for Elena in Germany",
+    "language": "JavaScript",
+    "license": "",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-31",
+    "homepage": "",
+    "size": 42,
+    "archived": false
+  },
+  {
     "name": "EnvelopForLive",
     "stars": 0,
     "updated_at": "2017-11-16",
@@ -1001,7 +1048,7 @@
   {
     "name": "index",
     "stars": 1,
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "topics": [
       "ai",
       "audio-development",
@@ -1030,7 +1077,7 @@
     "open_issues_count": 4,
     "created_at": "2026-04-15",
     "homepage": "",
-    "size": 782,
+    "size": 793,
     "archived": false
   },
   {
@@ -1549,6 +1596,24 @@
     "homepage": "",
     "size": 244,
     "archived": true
+  },
+  {
+    "name": "new-year-card-alexander",
+    "stars": 0,
+    "updated_at": "2026-12-31",
+    "topics": [],
+    "tracked": true,
+    "category": "archive",
+    "fork": false,
+    "description": "Интерактивная новогодняя открытка для друга Александра на 2027 год (мобильная и десктопная версии)",
+    "language": "HTML",
+    "license": "",
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "created_at": "2026-12-31",
+    "homepage": "",
+    "size": 218,
+    "archived": false
   },
   {
     "name": "obsidian_posts_smart_tags",

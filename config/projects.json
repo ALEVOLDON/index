@@ -194,6 +194,14 @@
           "notes": "Auto-discovered (description-based)",
           "custom_description": "Music nonprofit organization established in Ukraine, focused on the development of the Ukrainian underground scene.",
           "custom_badges": ""
+        },
+        {
+          "name": "behringer-live-rig",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered",
+          "custom_description": "Bilingual (RU/EN) landing page for an all-Behringer DAWless live electronic music rig with routing diagram, 4 builds, Web Audio groove preview, and 22 verified product links.",
+          "custom_badges": ""
         }
       ]
     },
@@ -454,6 +462,22 @@
           "notes": "Archived Project",
           "custom_description": "First steps in 3D web.",
           "custom_badges": "![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)"
+        },
+        {
+          "name": "elena-new-year-2027",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered (description-based)",
+          "custom_description": "Interactive New Year 2027 (Silvester) greeting card for Elena in Germany",
+          "custom_badges": ""
+        },
+        {
+          "name": "new-year-card-alexander",
+          "featured": false,
+          "priority": 1,
+          "notes": "Auto-discovered (description-based)",
+          "custom_description": "Интерактивная новогодняя открытка для друга Александра на 2027 год (мобильная и десктопная версии)",
+          "custom_badges": ""
         }
       ]
     }
